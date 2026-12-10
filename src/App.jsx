@@ -4,7 +4,7 @@ import TaskList from "./components/TaskList";
 import "./App.css";
 
 function App() {
-  var unused = 5;
+  
   const [tasks, setTasks] = useState([]);
   const [filter, setFilter] = useState("All");
   const [editingTask, setEditingTask] = useState(null);
